@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fincas Cacaoteras y Bananeras de la Costa del Ecuador</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f5f5f5;
+            color:#333;
+            line-height:1.7;
+        }
+
+        header{
+            background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+            url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80");
+            background-size:cover;
+            background-position:center;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        header h1{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+        header p{
+            font-size:22px;
+        }
+
+        nav{
+            background:#2d6a4f;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+        }
+
+        nav li{
+            margin:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffd166;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            color:#2d6a4f;
+            margin-bottom:20px;
+            text-align:center;
+        }
+
+        .contenedor{
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .texto{
+            flex:1;
+            min-width:300px;
+        }
+
+        .imagen{
+            flex:1;
+            min-width:300px;
+        }
+
+        .imagen img{
+            width:100%;
+            border-radius:12px;
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,.15);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#2d6a4f;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#1b4332;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .boton{
+            display:inline-block;
+            margin-top:20px;
+            background:#2d6a4f;
+            color:white;
+            padding:12px 25px;
+            border-radius:8px;
+            text-decoration:none;
+        }
+
+        .boton:hover{
+            background:#40916c;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Fincas Cacaoteras y Bananeras</h1>
+        <p>La riqueza agrícola de la Costa del Ecuador</p>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#cacao">Cacao</a></li>
+        <li><a href="#banano">Banano</a></li>
+        <li><a href="#importancia">Importancia</a></li>
+        <li><a href="#contacto">Más información</a></li>
+    </ul>
+</nav>
+
+<section id="cacao">
+
+<h2>Las Fincas Cacaoteras</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<p>
+El cacao es uno de los productos agrícolas más representativos del Ecuador.
+Las provincias de Los Ríos, Guayas, Manabí y El Oro poseen numerosas fincas
+dedicadas al cultivo del cacao fino de aroma, reconocido mundialmente por su
+excelente calidad.
+</p>
+
+<br>
+
+<p>
+Las fincas cacaoteras generan empleo para miles de familias y aportan
+significativamente a las exportaciones del país. El proceso incluye la
+siembra, cosecha, fermentación y secado del cacao antes de ser comercializado.
+</p>
+
+</div>
+
+<div class="imagen">
+
+<img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80" alt="Cultivo de cacao">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="banano" style="background:white;">
+
+<h2>Las Fincas Bananeras</h2>
+
+<div class="contenedor">
+
+<div class="imagen">
+
+<img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=900&q=80" alt="Plantación de banano">
+
+</div>
+
+<div class="texto">
+
+<p>
+El Ecuador es uno de los principales exportadores de banano del mundo.
+Las extensas plantaciones bananeras de la Costa producen fruta de alta calidad
+que llega a mercados de Europa, Asia y América.
+</p>
+
+<br>
+
+<p>
+Las fincas bananeras utilizan sistemas de riego, fertilización y control de
+plagas para garantizar una producción constante durante todo el año.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="importancia">
+
+<h2>Importancia Económica</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌱 Generación de empleo</h3>
+<p>
+Miles de trabajadores dependen de las actividades agrícolas relacionadas con
+el cacao y el banano.
+</p>
+</div>
+
+<div class="card">
+<h3>🚢 Exportaciones</h3>
+<p>
+Ambos productos representan una parte importante de las exportaciones
+ecuatorianas y fortalecen la economía nacional.
+</p>
+</div>
+
+<div class="card">
+<h3>🌎 Reconocimiento mundial</h3>
+<p>
+El cacao fino de aroma y el banano ecuatoriano son reconocidos por su calidad
+en numerosos países.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto" style="background:white; text-align:center;">
+
+<h2>Conoce más</h2>
+
+<p>
+Si deseas aprender más sobre la agricultura ecuatoriana, visita el sitio del
+Ministerio de Agricultura y Ganadería.
+</p>
+
+<a class="boton" href="https://www.agricultura.gob.ec/" target="_blank">
+Visitar sitio web
+</a>
+
+</section>
+
+<footer>
+
+<h3>Fincas Cacaoteras y Bananeras de la Costa del Ecuador</h3>
+
+<p>
+Página web educativa desarrollada en HTML y CSS.
+</p>
+
+</footer>
+
+</body>
+</html>
